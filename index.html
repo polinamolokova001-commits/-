@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Полины Молоковой</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="top">
+            <div class="photo-block">ПМ</div>
+            <div class="top-text">
+                <h1>Полина Молокова</h1>
+                <p class="lead">Студентка, начинающий специалист в сфере цифровых технологий.</p>
+                <button id="themeButton" class="button" type="button">Сменить тему</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Обо мне</h2>
+                <p>
+                    Я учусь создавать сайты на HTML, CSS и JavaScript. Мне нравится делать простые страницы,
+                    где информация расположена понятно и аккуратно. Сейчас я больше практикуюсь с версткой
+                    и пробую добавлять небольшую интерактивность.
+                </p>
+                <button id="moreButton" class="small-button" type="button">Показать больше</button>
+                <p id="moreText" class="hidden">
+                    В будущем хочу увереннее работать с сайтами, научиться делать адаптивную верстку
+                    и собирать небольшие проекты для портфолио.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Мои навыки</h2>
+                <p class="note">Нажмите на навык, чтобы выделить его.</p>
+                <ul id="skillsList" class="skills">
+                    <li>HTML-структура страницы</li>
+                    <li>CSS-оформление блоков</li>
+                    <li>Работа с цветом и отступами</li>
+                    <li>Простая интерактивность на JavaScript</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Учебный проект</h2>
+                <p>
+                    Этот сайт-портфолио — мой учебный проект. В нем есть заголовки, текстовые разделы,
+                    список навыков, ссылка, визуальный блок и JavaScript-файл с действиями на странице.
+                </p>
+                <a href="https://developer.mozilla.org/ru/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax" target="_blank">
+                    Материал, который я использую для изучения HTML
+                </a>
+            </section>
+
+            <section class="info-box">
+                <h2>Мини-план</h2>
+                <div class="steps">
+                    <div>1. Повторить HTML</div>
+                    <div>2. Улучшить CSS</div>
+                    <div>3. Сделать ещё один сайт</div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Связаться со мной</h2>
+                <form id="contactForm">
+                    <label for="nameInput">Ваше имя:</label>
+                    <input id="nameInput" type="text" placeholder="Введите имя">
+                    <button class="button" type="submit">Отправить</button>
+                </form>
+                <p id="formResult" class="result"></p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Связь: polina.molokova@example.com</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
